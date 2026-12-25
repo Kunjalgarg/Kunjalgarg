@@ -11,17 +11,3 @@
 Learning
 ---
 
-# 📈 GitHub Stats
-
-[![GitHub Streak](https://streak-stats.demolab.com?user=Kunjalgarg&theme=python-dark&border_radius=0&short_numbers=true&date_format=M%20j%5B%2C%20Y%5D&hide_total_contributions=true)](https://git.io/streak-stats)
-
-![GitHub Stats](https://github-readme-stats-sigma-five.vercel.app/api?username=Kunjalgarg&show_icons=true)
-
-![Languages](https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=Kunjalgarg&layout=compact)
-
-![](https://komarev.com/ghpvc/?username=Kunjalgarg)
-
----
-
-
-⭐ If you like my work, consider **starring the repositories**!
