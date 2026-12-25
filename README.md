@@ -5,20 +5,10 @@
 # I'm 𝑲𝒖𝒏𝒋𝒂𝒍
 🎓 B.Tech AI Student  
 💻 Python | Agentic AI & Computer Vision Enthusiast  
-🚀 Passionate about building intelligent systems, AI tools, and creative tech projects.
-
-Experimenting with **AI systems, Python automation, data processing, and modern web development**.  
-Currently exploring **LLMs, Retrieval-Augmented Generation (RAG), and Object-Detection**.
+🚀 Building intelligent systems, AI tools, and creative tech projects.
 
 ---
-
-# 📚 Presently Learning
-
-• Advanced RAG Architectures  
-• Vector Databases (FAISS, ChromaDB)  
-• FastAPI Backend Systems  
-• AI Agent Workflows
-
+Learning
 ---
 
 # 📈 GitHub Stats
